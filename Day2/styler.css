@@ -1,0 +1,39 @@
+/* span{
+    color: blue;
+} */
+
+*{
+    margin: 5px;
+    padding: 5px;
+
+}
+
+h1{
+    background-color: aqua;
+    height: 300px;
+    width: 300px;
+    border: 10px solid orange;
+    /* padding: 20px;
+    margin: 50px; */
+    display: inline;
+}
+h2{
+    background-color: brown;
+    height: 200px;
+    width: 300px;
+    display: inline-block;
+}
+span{
+    color: pink;
+    height: 200px;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    margin-top: 150px;
+    margin-bottom: 150px ;
+    /* display: block; */
+
+}
+
+/* #inline element if u want to apply padding : u can apply in horizontal way
+if u want apply margin u can apply in :horizontalway only */

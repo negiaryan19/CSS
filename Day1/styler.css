@@ -1,0 +1,94 @@
+/* Tag element selector */
+/* h1{
+    background-color: pink;
+}
+ul{
+    background-color: aquamarine;
+}
+h2{
+    background-color: blue;
+} */
+/* id selector */
+
+/* #first{
+    background-color: blue;
+}
+#second{
+    background-color: pink;
+} */
+
+/* class based selection */
+
+/* .third{
+    background-color: green;
+}
+
+.fourth{
+    background-color:violet;
+} */
+
+/* group based selection */
+
+/* h1 , .fourth,#first{
+    background-color: aqua;
+
+} */
+
+
+
+
+/* RGB :
+(0-255)(0-255)(0-255)=total memory
+
+
+127 - 8 bits
+140 - 8 bits
+209 - 8 bits
+ total     24 bits= 3byte
+
+
+111111111=255
+000000000=0 */
+/* h1{
+    background-color: rgba(19, 118, 161, 0.5);
+}
+h2{
+    background-color: hsl(110, 50%, 50%,0.6)
+
+
+  
+    
+}*/
+/* h1 { 
+    background-color: #639747;
+} */
+
+
+h1{
+    font-size: 50px;  /* px:picture element */
+}
+
+
+li{
+    font-size: 1em;
+}
+
+html{
+    font-size: 40px;
+}
+
+
+h2{
+    font-size: 1vw;
+    font-family: 'gill sans','gill sans MT','calibri','trebuchet MS','';
+    font-weight: 100;
+}
+li{
+    font-size: 50;
+}
+p{
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

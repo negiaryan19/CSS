@@ -1,0 +1,14 @@
+#container{
+    height: 200px;
+    width: 300px;
+    background-color: red;
+    position: relative;
+}
+.box{
+    box-sizing: border-box;
+    background-color: darkblue;
+}
+.first{
+    height: 50px;
+    width: 50px;
+}

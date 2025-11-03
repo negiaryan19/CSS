@@ -1,0 +1,46 @@
+.container{
+    background-color: antiquewhite;
+    
+    display: flex;
+    height: 500px;
+    flex-direction:row;
+
+    /* u can use row,row-reverse,column,column-reverse */
+    justify-content:center;
+    /* u can use space-around,space-start,space-evenly,start,end,center */
+    /* justify content ; main axis ke around kam krta hai
+    main axis decide kon krega apka flex direction */
+    align-items: center;
+    /* align items work around cross axis */
+    flex-wrap: wrap;
+    gap: 10px; 
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+   margin: 5px;
+
+}
+.first{
+    background-color: orange;
+    /* flex-grow: 1;
+    flex-basis: 300px; */
+}
+.second{
+    background-color: green;
+    /* flex-grow: 2;  
+    flex-shrink: 5; */
+}.third{
+
+    background-color: red;
+     align-self: flex-start;
+    /* flex-grow: 3; */
+}
+.fourth{
+    background-color: chartreuse;
+   
+    /* flex-grow: 5; */
+}
+/* flex-grow : helps to divid the container*/
+/* flex shrink  */
